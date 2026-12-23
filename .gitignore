@@ -1,0 +1,9 @@
+# This repo is public: ignore everything except images, the README and what Pages needs
+*
+!*/
+!*.png
+!*.svg
+!*.ico
+!/README.md
+!/.gitignore
+!/.nojekyll
